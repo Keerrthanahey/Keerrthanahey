@@ -1,115 +1,236 @@
 <div align="center">
 
-# N T Keerrthana
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:123b5d,100:00c2d1&height=220&section=header&text=Keerthana%20N.T.&fontColor=eafaff&fontSize=54&fontAlignY=36&desc=Mechanical%20Engineering%20%C2%B7%20Software%20%C2%B7%20AI%20%C2%B7%20Aerospace&descAlignY=59&descSize=17&animation=fadeIn" alt="Keerthana N.T. — Mechanical Engineering, Software, AI and Aerospace" />
 
-**Mechanical Engineering student at VIT Chennai · Software · AI · Aerospace**
+<a href="https://github.com/Keerrthanahey">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=54D6E8&center=true&vCenter=true&width=760&lines=Mechanical+engineering+meets+software.;Building+useful+things+with+code+and+curiosity.;Exploring+AI%2C+space+technology+and+engineering." alt="Typing introduction" />
+</a>
 
-*Building across disciplines. Curious about machines, code and space.*
+<br/>
 
-<a href="https://github.com/Keerrthanahey"><img src="https://img.shields.io/badge/GitHub-Profile-161b22?style=flat-square&logo=github" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/n-t-keerrthana-30a819316/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ntkeerrthana148b@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Keerrthanahey"><img src="https://img.shields.io/badge/GitHub-Keerrthanahey-0b1726?style=for-the-badge&logo=github&logoColor=54d6e8" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/n-t-keerrthana-30a819316/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1726?style=for-the-badge&logo=linkedin&logoColor=54d6e8" alt="LinkedIn" /></a>
+<a href="mailto:ntkeerrthana148b@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0b1726?style=for-the-badge&logo=gmail&logoColor=54d6e8" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=Keerrthanahey&style=for-the-badge&color=123b5d&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+## `$ whoami`
 
-### The blueprint.
+```yaml
+name       : Keerthana N.T.
+role       : Mechanical Engineering undergraduate
+university : VIT Chennai
+based_in   : Chennai, India
+interests  :
+  - Aerospace engineering and space technology
+  - Full-stack development and software engineering
+  - Artificial intelligence, machine learning and computer vision
+  - Robotics, motorsport and engineering design
+currently  : Building software projects and exploring applied AI
+goal       : Contribute to India's aerospace and space ecosystem
+```
 
-I'm **N T Keerrthana**, a second-year B.Tech Mechanical Engineering student at **VIT Chennai**. I enjoy understanding how things work and finding ways to build useful things from what I learn.
+I'm a Mechanical Engineering student who enjoys working across disciplines. I like understanding how things work — whether that's a mechanical system, a web application, or an AI model — and turning that understanding into something useful.
 
-My academic interests are rooted in mechanical and aerospace engineering — particularly propulsion, thermodynamics, fluid mechanics and space technology. Alongside that, I spend time building software, exploring AI/ML, and developing full-stack applications.
+My interests sit at the intersection of **engineering, software and space technology**. I enjoy building full-stack applications, experimenting with AI/ML, and applying computational tools to real-world engineering problems.
 
-I like moving between the physical and digital sides of engineering: from CAD, powertrain systems and simulation to APIs, databases and AI-powered tools. I'm especially interested in how software and computation can support engineering research and real-world problem solving.
+## What I work on
 
-- **Studying:** Mechanical Engineering at VIT Chennai
-- **Exploring:** Aerospace, propulsion, AI/ML and software engineering
-- **Building:** Web applications, engineering tools and AI-based projects
-- **Working towards:** A future in aerospace and India's space ecosystem
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## Featured projects
+### ⚙️ Engineering
 
-### AstrasAI
+Understanding and designing physical systems.
 
-Satellite-imagery and geospatial intelligence project exploring glacial lake monitoring, road-network detection and urban drainage analysis.
+- Mechanical design and CAD
+- Thermodynamics and fluid mechanics
+- Motorsport and powertrain systems
+- Simulation and design validation
 
-AI/ML · Computer Vision · Geospatial Analysis · Satellite Imagery
+</td>
+<td width="33%" valign="top">
 
-[Repository](https://github.com/Keerrthanahey/astrasAI-monitor-glacial-lakes-detect-road-networks-and-analyze-urban-drainage-systems)
+### 💻 Software
 
-### HealthTwin
+Turning ideas into usable applications.
 
-A local-first personal health dashboard for organizing medical records, tracking vitals, viewing health timelines and managing data through JSON import/export.
+- Full-stack web development
+- Frontend experiences and APIs
+- Backend services and databases
+- Prototyping and product development
 
-JavaScript · Node.js · Web Development
+</td>
+<td width="33%" valign="top">
 
-[Live website](https://healthtwin.app) · [Source code](https://github.com/Keerrthanahey/Dharth-HealthTwin)
+### 🧠 AI & Space
 
-### CoatLab
+Applying computation to complex problems.
 
-A coating research platform combining a modern web interface with Python backend services and AI-assisted workflows.
+- Machine learning and computer vision
+- LLM-powered applications
+- Satellite imagery and geospatial analysis
+- Aerospace and space technology
 
-Next.js · React · Python · FastAPI
-
-[Repository](https://github.com/Keerrthanahey/CoatLab)
-
-### ChipPilot
-
-An AI-assisted RTL design-space exploration project focused on evaluating Power, Performance and Area (PPA) trade-offs through synthesis and timing analysis.
-
-RTL · Yosys · OpenSTA · AI
-
-[Repository](https://github.com/Keerrthanahey/ChipPilot)
-
-### ASME VIT Chennai
-
-A full-stack platform for the ASME VIT Chennai Student Chapter, supporting its digital presence, events and community activities.
-
-Next.js · React · FastAPI · PostgreSQL · Firebase
-
-[Repository](https://github.com/Keerrthanahey/ASME-VIT-CHENNAI-STUDENT-CHAPTER)
-
-### More projects
-
-- [InfraVision AI](https://github.com/Keerrthanahey/InfraVision-AI) — computer-vision exploration for infrastructure-related applications.
-- [MediFlow](https://github.com/Keerrthanahey/MediFlow---AI-Healthcare-Navigation-Patient-Care-Coordination-Agent-with-Live-PHI-Redaction-) — AI-assisted healthcare navigation and care coordination.
-- [ThermoSim 203](https://github.com/Keerrthanahey/ThermoSim-203) — an interactive thermodynamics learning tool.
-- [Earthwatch Atlas](https://github.com/Keerrthanahey/earthwatch-atlas)
-- [GraphRAG Entertainment Intelligence](https://github.com/Keerrthanahey/GraphRAG-Entertainment-Intelligence)
-- [180DC Admin Website](https://github.com/Keerrthanahey/180dc-admin-website)
-- [CSI Website](https://github.com/Keerrthanahey/CSI-site) · [CSI App](https://github.com/Keerrthanahey/CSI-APP)
+</td>
+</tr>
+</table>
 
 ---
 
-## Experience
+## Featured projects
 
-| Area | Experience |
-|---|---|
-| **Aerospace** | Internship experience at HAL Aerospace Division, with exposure to tooling, design and planning activities. |
-| **Aviation** | Internship experience with Blue Dart Aviation's Engineering and Planning teams. |
-| **Motorsport** | Finance Lead for Team Blitz Racing's combustion-vehicle team, supporting budgeting and sponsorship coordination. |
-| **Student communities** | Technical and development work for student initiatives and communities at VIT Chennai. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Research & learning
+### 🛰️ [AstrasAI](https://github.com/Keerrthanahey/astrasAI-monitor-glacial-lakes-detect-road-networks-and-analyze-urban-drainage-systems)
 
-- **NSSS 2026:** Oral abstract accepted on *Cryogenic-Laser-Based Space Debris Mitigation and Active Removal System (CLDDS)*.
-- **NPTEL:** Completed *Introduction to Aerospace Engineering – Flight Mechanics*.
-- **Currently exploring:** Aerospace systems, propulsion, space technology, machine learning and engineering simulation.
+Earth-observation and geospatial intelligence project exploring satellite imagery for glacial lake detection, road-network mapping, urban drainage analysis and flood-risk assessment.
+
+`AI/ML` `Computer Vision` `Geospatial` `Satellite Imagery`
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 [HealthTwin](https://healthtwin.app)
+
+A local-first personal health dashboard for organizing medical records, tracking vitals, viewing health timelines and managing data through JSON import/export.
+
+`JavaScript` `Node.js` `Web Development`
+
+[Live Website](https://healthtwin.app) · [Source Code](https://github.com/Keerrthanahey/Dharth-HealthTwin)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 [CoatLab](https://github.com/Keerrthanahey/CoatLab)
+
+A coating research platform combining a modern web interface with Python backend services and AI-assisted workflows.
+
+`Next.js` `React` `Python` `FastAPI`
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ [ChipPilot](https://github.com/Keerrthanahey/ChipPilot)
+
+AI-assisted RTL design-space exploration focused on evaluating Power, Performance and Area (PPA) trade-offs through synthesis and timing analysis.
+
+`RTL` `Yosys` `OpenSTA` `AI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ [ASME VIT Chennai](https://github.com/Keerrthanahey/ASME-VIT-CHENNAI-STUDENT-CHAPTER)
+
+Full-stack platform for the ASME VIT Chennai Student Chapter, with event, community and administrative features.
+
+`Next.js` `React` `FastAPI` `PostgreSQL` `Firebase`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏙️ [InfraVision AI](https://github.com/Keerrthanahey/InfraVision-AI)
+
+Computer-vision project exploring AI-based visual analysis for infrastructure-related applications.
+
+`Python` `FastAPI` `OpenCV` `Deep Learning`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🩻 [MediFlow](https://github.com/Keerrthanahey/MediFlow---AI-Healthcare-Navigation-Patient-Care-Coordination-Agent-with-Live-PHI-Redaction-)
+
+AI-assisted healthcare navigation and care-coordination application.
+
+`React` `Python` `FastAPI` `AI`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌡️ [ThermoSim 203](https://github.com/Keerrthanahey/ThermoSim-203)
+
+An interactive simulator built around thermodynamics and thermal-engineering concepts.
+
+`JavaScript` `Web Development`
+
+</td>
+</tr>
+</table>
+
+**More projects:** [Earthwatch Atlas](https://github.com/Keerrthanahey/earthwatch-atlas) · [GraphRAG Entertainment Intelligence](https://github.com/Keerrthanahey/GraphRAG-Entertainment-Intelligence) · [180DC Admin Website](https://github.com/Keerrthanahey/180dc-admin-website) · [CSI Website](https://github.com/Keerrthanahey/CSI-site) · [CSI App](https://github.com/Keerrthanahey/CSI-APP)
 
 ---
 
 ## Tech I work with
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Java · JavaScript · C · C++ · Python · TypeScript · HTML · CSS |
-| **Frontend** | React · Next.js · Vite · Tailwind CSS · Three.js · Framer Motion |
-| **Backend** | FastAPI · Node.js · Express · REST APIs · Hono |
-| **AI & ML** | PyTorch · OpenCV · scikit-learn · NumPy · Pandas · XGBoost · Ultralytics · LangChain · LangGraph |
-| **Databases** | PostgreSQL · MySQL · Firebase · Supabase · ChromaDB |
-| **Tools & platforms** | Git · GitHub · Docker · Postman · Figma · VS Code · Vercel · Cloudflare · Netlify |
+<div align="center">
+
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript,html,css" alt="Python, Java, C, C++, JavaScript, TypeScript, HTML and CSS" />
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs" alt="React, Next.js, Vite, Tailwind CSS and Three.js" />
+<br/>Framer Motion · GSAP · React Three Fiber · Recharts
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" alt="FastAPI, Node.js and Express" />
+<br/>REST APIs · Hono · Cloudflare Workers
+</td>
+</tr>
+<tr>
+<td><b>AI / ML</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn" alt="PyTorch, OpenCV and scikit-learn" />
+<br/>TorchVision · NumPy · Pandas · XGBoost · Ultralytics · LangChain · LangGraph · Gemini API · OpenAI API · ChromaDB
+</td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,supabase" alt="PostgreSQL, MySQL, Firebase and Supabase" />
+<br/>SQLAlchemy · Alembic
+</td>
+</tr>
+<tr>
+<td><b>Tools & Platforms</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,vercel,cloudflare" alt="Git, GitHub, Docker, Postman, Figma, VS Code, Vercel and Cloudflare" />
+<br/>Netlify
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## Beyond the screen
+
+- **Finance Lead — Team Blitz Racing (CV):** Supporting budgeting, sponsorship coordination and the team's combustion-vehicle programme.
+- **Aerospace exposure:** Internship experience at HAL Aerospace Division, including exposure to tooling, design and planning activities.
+- **Aviation exposure:** Internship experience with Blue Dart Aviation's engineering and planning teams.
+- **Space research interest:** Exploring cryogenic systems, space debris mitigation and aerospace research.
 
 ---
 
@@ -117,25 +238,19 @@ Next.js · React · FastAPI · PostgreSQL · Firebase
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Keerrthanahey&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Keerrthanahey&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Keerrthanahey&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&title_color=54d6e8&icon_color=54d6e8" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Keerrthanahey&hide_border=true&theme=tokyonight&ring=54d6e8&fire=54d6e8&currStreakLabel=54d6e8" alt="GitHub contribution streak" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerrthanahey&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerrthanahey&layout=compact&hide_border=true&theme=tokyonight&title_color=54d6e8" alt="Most used languages" />
 
 </div>
 
 ---
 
-## Connect
-
-I'm always interested in learning from people working across engineering, aerospace and software. If you're building something interesting or would like to collaborate, feel free to reach out.
-
-- **LinkedIn:** [N T Keerrthana](https://www.linkedin.com/in/n-t-keerrthana-30a819316/)
-- **Email:** [ntkeerrthana148b@gmail.com](mailto:ntkeerrthana148b@gmail.com)
-- **GitHub:** [@Keerrthanahey](https://github.com/Keerrthanahey)
-
 <div align="center">
 
-*Mechanical engineering mindset. Software builder. Aerospace enthusiast.*
+### Curious about how things work. Excited by what we can build.
+
+*Engineering mind · Software builder · Space enthusiast*
 
 </div>
