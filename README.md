@@ -27,11 +27,11 @@ I enjoy taking ideas from concept to working prototypes — from full-stack plat
 
 ## Tech Stack
 
-*Technologies reflected in the projects and dependency files across my repositories.*
+*Technologies reflected in my projects, repositories and development experience.*
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,html,css" alt="Python, TypeScript, JavaScript, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript,html,css" alt="Python, Java, C, C++, JavaScript, TypeScript, HTML and CSS" />
 </p>
 
 ### Frontend
@@ -97,6 +97,9 @@ A computer-vision project using Python, FastAPI, OpenCV and deep-learning models
 
 ### 🩺 [MediFlow](https://github.com/Keerrthanahey/MediFlow---AI-Healthcare-Navigation-Patient-Care-Coordination-Agent-with-Live-PHI-Redaction-)
 An AI-assisted healthcare navigation and care-coordination project, with a React frontend and FastAPI backend.
+
+### 💚 [HealthTwin](https://healthtwin.app) · [Source Code](https://github.com/Keerrthanahey/Dharth-HealthTwin)
+A local-first personal health-record dashboard for organizing medical records, tracking vital signs, viewing health timelines and importing or exporting JSON backups. Built with JavaScript and Node.js, with local JSON-file storage.
 
 ### 🌐 More projects
 - [Earthwatch Atlas](https://github.com/Keerrthanahey/earthwatch-atlas) — geospatial and Earth-observation interface.
