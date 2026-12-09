@@ -1,145 +1,125 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Keerrthana;Mechanical+Engineer+@+VIT+Chennai;Full+Stack+Developer;ISRO+Aspirant+🚀;Building+AI+for+Space+Technology" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://github.com/Keerrthanahey.png" width="140" alt="Profile Photo" />
+# Hi, I'm Keerthana 👋
+
+### Mechanical Engineering Student · Full-Stack Developer · AI/ML Enthusiast
+
+**VIT Chennai** · Building at the intersection of engineering, software and space technology.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Keerrthanahey)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/n-t-keerrthana-30a819316/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ntkeerrthana148b@gmail.com)
+
+</div>
+
+---
+
+## About
+
+I'm a Mechanical Engineering student at **VIT Chennai** with a strong interest in aerospace, space technology, software development and applied AI.
+
+I enjoy taking ideas from concept to working prototypes — from full-stack platforms and AI-powered tools to engineering and simulation projects. I'm particularly interested in using computer vision and machine learning for real-world problems, including Earth observation and infrastructure analysis.
+
+- 🎓 B.Tech Mechanical Engineering, VIT Chennai
+- 🚀 Aspiring to contribute to India's space and aerospace ecosystem
+- 💻 Interested in full-stack development, AI/ML and computer vision
+- 🛠️ Exploring the overlap between engineering, simulation and software
+
+## Tech Stack
+
+*Technologies reflected in the projects and dependency files across my repositories.*
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,html,css" alt="Python, TypeScript, JavaScript, HTML and CSS" />
 </p>
 
-<p align="center">
-  <img src="https://i.ibb.co/YBcYp6M/image-3ae1c4.png" width="100%" alt="Banner" />
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs" alt="React, Next.js, Vite, Tailwind CSS and Three.js" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Keerrthanahey&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+- React · Next.js · Vite · Tailwind CSS
+- Framer Motion · GSAP · Three.js · React Three Fiber
+- Recharts · React Router
+
+### Backend & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" alt="FastAPI, Node.js and Express" />
+</p>
+
+- Python · FastAPI · Node.js
+- REST APIs · Hono · Cloudflare Workers
+
+### AI / ML & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn" alt="PyTorch, OpenCV and scikit-learn" />
+</p>
+
+- PyTorch · TorchVision · OpenCV
+- NumPy · Pandas · scikit-learn · XGBoost
+- Ultralytics · LangChain · LangGraph
+- Google Gemini API · OpenAI API
+- ChromaDB · Sentence Transformers
+
+### Databases & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,supabase,vercel,cloudflare" alt="PostgreSQL, MySQL, Firebase, Supabase, Vercel and Cloudflare" />
+</p>
+
+- PostgreSQL · MySQL · Supabase · Firebase
+- SQLAlchemy · Alembic
+- Vercel · Netlify · Cloudflare
+
+### Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode" alt="Git, GitHub, Docker, Postman, Figma and VS Code" />
 </p>
 
 ---
 
-## 👩‍💻 Profile Summary
+## Selected Projects
 
-- 🎓 **Mechanical Engineering** Student at **VIT Chennai**
-- 💻 **Full Stack Developer** specializing in modern web applications
-- ⚛️ Skilled in **Frontend**, **Backend**, and **Next.js** development
-- 🤖 Passionate about **Artificial Intelligence**, **Computer Vision**, and **Satellite Image Processing**
-- 🛰️ **ISRO Aspirant** focused on Space Technology and Earth Observation
+### 🛰️ [AstrasAI — Earth Observation & Geospatial Intelligence](https://github.com/Keerrthanahey/astrasAI-monitor-glacial-lakes-detect-road-networks-and-analyze-urban-drainage-systems)
+AI-driven work focused on satellite imagery, glacial lake detection, road-network mapping, urban drainage analysis and flood-risk assessment.
 
----
+### 🧪 [CoatLab](https://github.com/Keerrthanahey/CoatLab)
+An AI-oriented coating research platform combining a modern web interface with Python services and LLM-powered workflows.
 
-## 🌐 Connect With Me
+### ⚙️ [ChipPilot](https://github.com/Keerrthanahey/ChipPilot)
+An AI-assisted RTL design-space exploration project investigating Power, Performance and Area (PPA) trade-offs using RTL optimization, Yosys synthesis and OpenSTA timing analysis.
 
-<p align="left">
-  <a href="https://github.com/Keerrthanahey">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/n-t-keerrthana-30a819316/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:ntkeerrthana148b@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+### 🏛️ [ASME VIT Chennai Student Chapter](https://github.com/Keerrthanahey/ASME-VIT-CHENNAI-STUDENT-CHAPTER)
+A full-stack student chapter platform built with a Next.js frontend, FastAPI backend, PostgreSQL, Firebase and supporting services.
 
----
+### 🏙️ [InfraVision AI](https://github.com/Keerrthanahey/InfraVision-AI)
+A computer-vision project using Python, FastAPI, OpenCV and deep-learning models for infrastructure-focused visual analysis.
 
-# 💻 Tech Stack
+### 🩺 [MediFlow](https://github.com/Keerrthanahey/MediFlow---AI-Healthcare-Navigation-Patient-Care-Coordination-Agent-with-Live-PHI-Redaction-)
+An AI-assisted healthcare navigation and care-coordination project, with a React frontend and FastAPI backend.
 
-### 🚀 Programming Languages
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+### 🌐 More projects
+- [Earthwatch Atlas](https://github.com/Keerrthanahey/earthwatch-atlas) — geospatial and Earth-observation interface.
+- [GraphRAG Entertainment Intelligence](https://github.com/Keerrthanahey/GraphRAG-Entertainment-Intelligence) — retrieval and graph-based exploration using LLM and vector-search tooling.
+- [180DC Admin Website](https://github.com/Keerrthanahey/180dc-admin-website) — administrative web platform.
+- [ThermoSim 203](https://github.com/Keerrthanahey/ThermoSim-203) — thermodynamics and thermal-systems simulator.
+- [CSI Website](https://github.com/Keerrthanahey/CSI-site) · [CSI App](https://github.com/Keerrthanahey/CSI-APP)
 
 ---
 
-### 🎨 Frontend Development
+## GitHub Activity
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Shadcn/UI-000000?style=for-the-badge"/>
-</p>
-
----
-
-### ⚙️ Backend Development
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Keerrthanahey&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Keerrthanahey&hide_border=true" alt="GitHub contribution streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerrthanahey&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
+</div>
 
 ---
 
-### 🤖 AI & Machine Learning
+<div align="center">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
+*Curious by nature. Engineering by choice. Building with purpose.*
 
----
-
-### 🗄️ Database
-
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
----
-
-### 🛠️ Tools & Technologies
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cursor_AI-555555?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Warp-000000?style=for-the-badge&logo=warp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</p>
-
----
-
-## 🚀 Featured Project
-
-### 🌍 AstrasAI — AI-Powered Earth Observation Platform
-
-- 🛰️ **97.7% Accuracy** using **DeepLabV3+** for satellite image segmentation
-- 🌊 Automated **Glacial Lake Detection**
-- 🏙️ Urban Drainage & Infrastructure Analysis
-- ⚠️ AI-assisted Flood Risk Assessment & Early Warning
-- 🌐 **Live Demo:** https://astrasai.netlify.app/
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Keerrthanahey&show_icons=true&theme=radical&hide_border=false" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Keerrthanahey&theme=radical&hide_border=false" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerrthanahey&layout=compact&theme=radical&hide_border=false" width="40%" />
-</p>
-
----
-
-<p align="center">
-  <i>"Engineering is not just about solving problems — it's about solving the right ones."</i>
-  <br/><br/>
-  <b>Thanks for visiting my profile 💙🚀</b>
-</p>
+</div>
