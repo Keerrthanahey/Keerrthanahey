@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:123b5d,100:00c2d1&height=220&section=header&text=Keerthana%20N.T.&fontColor=eafaff&fontSize=54&fontAlignY=36&desc=Mechanical%20Engineering%20%C2%B7%20Software%20%C2%B7%20AI%20%C2%B7%20Aerospace&descAlignY=59&descSize=17&animation=fadeIn" alt="N.T. Keerrthana — Mechanical Engineering, Full Stack Developer, AI ML and Aerospace" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:123b5d,100:00c2d1&height=220&section=header&text=N.T.%20Keerrthana&fontColor=eafaff&fontSize=54&fontAlignY=36&desc=Mechanical%20Engineering%20%C2%B7%20Coding%20%C2%B7%20AI%20%C2%B7%20Aerospace&descAlignY=59&descSize=17&animation=fadeIn" alt="N.T. Keerrthana — Mechanical Engineering, Full Stack Developer, AI ML and Aerospace" />
 
 <a href="https://github.com/Keerrthanahey">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=54D6E8&center=true&vCenter=true&width=760&lines=Mechanical+engineering+meets+software.;Building+useful+things+with+code+and+curiosity.;Exploring+AI%2C+space+technology+and+engineering." alt="Typing introduction" />
